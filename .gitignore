@@ -1,0 +1,77 @@
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE Files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.iml
+*.iws
+
+# Backend (Java/Maven/Spring Boot)
+Task-Tracker-backend/target/
+Task-Tracker-backend/.mvn/wrapper/maven-wrapper.jar
+Task-Tracker-backend/mvnw
+Task-Tracker-backend/mvnw.cmd
+*.class
+*.jar
+*.war
+*.ear
+*.log
+*.ctxt
+.mtj.tmp/
+hs_err_pid*
+
+# Frontend (Node/React/Vite)
+TaskFlow frontend/node_modules/
+TaskFlow frontend/dist/
+TaskFlow frontend/.next/
+TaskFlow frontend/out/
+TaskFlow frontend/build/
+TaskFlow frontend/.cache/
+TaskFlow frontend/coverage/
+TaskFlow frontend/.turbo/
+TaskFlow frontend/*.tsbuildinfo
+TaskFlow frontend/.env.local
+TaskFlow frontend/.env.development.local
+TaskFlow frontend/.env.test.local
+TaskFlow frontend/.env.production.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+pnpm-debug.log*
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary Files
+*.tmp
+*.temp
+.cache/
+
+# Package Manager
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
